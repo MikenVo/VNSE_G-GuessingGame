@@ -1,4 +1,4 @@
-# HOW TO PLAY?
+# INSTRUCTIONS
 # 1. INSTALL PYTHON (https://www.python.org/)
 # 2. OPEN YOUR TERMINAL
 # 3. TYPE "cd 'the directory you put the file'"
